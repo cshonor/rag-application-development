@@ -1,0 +1,8 @@
+# 按需取消注释或追加版本 pin
+# openai>=1.0.0
+# langchain>=0.2.0
+# chromadb>=0.4.0
+# sentence-transformers>=2.2.0
+# python-dotenv>=1.0.0
+# jupyter>=1.0.0
+# ipykernel>=6.0.0
